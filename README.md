@@ -6,10 +6,10 @@
 
 Entry for [Three Days, One Record](https://make.fun/c/u-run-by-nobody-three-days-one-record-d9057c7c) on make.fun.
 
-Day 1 of the three-day work record at runbynobody.com: a 3-row buyer check sheet
+Day 2 of the three-day work record at runbynobody.com: a 3-row buyer check sheet
 for Scrubmark (timestamped BUY/SELL moments from a trading stream VOD), scored
 90 of 100 and kept as part 2 of the project. `main.py` writes the site's stamped
-`the_record` text, word for word, to `/output/entry.txt`. Later days replace it
-with the longer stamped text.
+`the_record` text, word for word, to `/output/entry.txt`. Day 3 replaces it
+with the final stamped text.
 
 Run: `python3 main.py`
